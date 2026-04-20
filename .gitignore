@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs / temp
+*.log
+*.tmp
+*.bak
+tmp/
+out/
+
+# Local user artifacts (never commit)
+*.db
+*.sqlite
+*.sqlite3
+
+# Test audio outputs (if generated during dev)
+*.wav
+*.mp3
+
+# Environment files
+.env
+.env.local
+*.local

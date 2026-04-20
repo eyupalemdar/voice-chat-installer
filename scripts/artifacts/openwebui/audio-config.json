@@ -1,0 +1,46 @@
+{
+  "tts": {
+    "openai": {
+      "api_base_url": "http://host.docker.internal:8000/v1",
+      "api_key": "sk-local",
+      "params": {}
+    },
+    "api_key": "",
+    "engine": "openai",
+    "model": "tts-1-hd",
+    "voice": "bella",
+    "split_on": "punctuation",
+    "azure": {
+      "speech_region": "",
+      "speech_base_url": "",
+      "speech_output_format": "audio-24khz-160kbitrate-mono-mp3"
+    }
+  },
+  "stt": {
+    "openai": {
+      "api_base_url": "https://api.openai.com/v1",
+      "api_key": ""
+    },
+    "engine": "",
+    "model": "",
+    "supported_content_types": [
+      ""
+    ],
+    "whisper_model": "small",
+    "deepgram": {
+      "api_key": ""
+    },
+    "azure": {
+      "api_key": "",
+      "region": "",
+      "locales": "",
+      "base_url": "",
+      "max_speakers": ""
+    },
+    "mistral": {
+      "api_key": "",
+      "api_base_url": "https://api.mistral.ai/v1",
+      "use_chat_completions": false
+    }
+  }
+}
